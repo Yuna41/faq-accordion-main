@@ -1,0 +1,193 @@
+@import url("https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+*, *:before, *:after {
+  box-sizing: border-box;
+}
+
+html, body, div, span, object, iframe, figure, h1, h2, h3, h4, h5, h6, p, blockquote, pre, a, code, em, img, small, strike, strong, sub, sup, tt, b, u, i, ol, ul, li, dl, dt, dd, fieldset, form, label, table, caption, tbody, tfoot, thead, tr, th, td, main, canvas, embed, footer, header, nav, section, video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: baseline;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  text-size-adjust: none;
+}
+
+footer, header, nav, section, main {
+  display: block;
+}
+
+body {
+  line-height: 1;
+}
+
+a {
+  text-decoration: none;
+}
+
+ol, ul {
+  list-style: none;
+}
+
+dd {
+  margin: 0;
+}
+
+blockquote, q {
+  quotes: none;
+}
+
+blockquote:before, blockquote:after, q:before, q:after {
+  content: "";
+  content: none;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+input {
+  -webkit-appearance: none;
+  border-radius: 0;
+}
+
+html {
+  font-size: 10px;
+}
+
+body {
+  font-family: "Work Sans", sans-serif;
+  font-weight: 400;
+  font-size: 1.6rem;
+  color: hsl(292, 42%, 14%);
+}
+
+.faq-bg {
+  min-height: 100vh;
+  background: hsl(275, 100%, 97%) url(../../assets/images/background-pattern-desktop.svg) no-repeat top center;
+  position: relative;
+}
+@media (max-width: 768px) {
+  .faq-bg {
+    background: hsl(275, 100%, 97%) url(../../assets/images/background-pattern-mobile.svg) no-repeat center top;
+  }
+}
+.faq-inner {
+  background: hsl(0, 100%, 100%);
+  border-radius: 15px;
+  padding: 40px 40px 20px;
+  max-width: 600px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 2px 16px hsl(292, 16%, 49%);
+}
+@media (max-width: 768px) {
+  .faq-inner {
+    padding: 30px 20px 10px;
+    border-radius: 10px;
+    width: 88%;
+  }
+}
+.faq-ttl {
+  font-size: 5.4rem;
+  font-weight: 700;
+  position: relative;
+  padding-left: 1.1em;
+  margin-bottom: 20px;
+}
+@media (max-width: 768px) {
+  .faq-ttl {
+    font-size: 3rem;
+    padding-left: 1.5em;
+    margin-bottom: 10px;
+  }
+}
+.faq-ttl:before {
+  content: "";
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  background: url(../../assets/images/icon-star.svg) no-repeat center center/contain;
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+}
+@media (max-width: 768px) {
+  .faq-ttl:before {
+    width: 24px;
+    height: 24px;
+  }
+}
+.faq-list div {
+  line-height: 1.4;
+}
+@media (max-width: 768px) {
+  .faq-list div {
+    line-height: 1.2;
+  }
+}
+.faq-list div + div {
+  border-top: 1px solid hsl(275, 100%, 97%);
+}
+.faq-q {
+  font-weight: 600;
+  padding: 28px 45px 28px 0;
+  position: relative;
+  cursor: pointer;
+  transition: 0.5s ease;
+}
+@media (max-width: 768px) {
+  .faq-q {
+    padding: 20px 45px 20px 0;
+  }
+}
+.faq-q:before {
+  content: "";
+  display: inline-block;
+  width: 30px;
+  height: 30px;
+  background: url(../../assets/images/icon-plus.svg) no-repeat center center/contain;
+  position: absolute;
+  top: 26px;
+  right: 0;
+  transition: 0.3s ease;
+}
+@media (max-width: 768px) {
+  .faq-q:before {
+    top: 50%;
+    transform: translateY(-50%);
+  }
+}
+@media (min-width: 769px) {
+  .faq-q:hover {
+    color: #AD28EB;
+  }
+}
+.faq-q.open:before {
+  background: url(../../assets/images/icon-minus.svg) no-repeat center center/contain;
+}
+.faq-q.open + .faq-a {
+  height: auto;
+  display: block;
+  overflow: auto;
+  padding-bottom: 28px;
+}
+@media (max-width: 768px) {
+  .faq-q.open + .faq-a {
+    padding-bottom: 20px;
+  }
+}
+.faq-a {
+  height: 0;
+  overflow: hidden;
+  color: hsl(292, 16%, 49%);
+  transition: 0.5s ease;
+}
+
+/*# sourceMappingURL=style.css.map */

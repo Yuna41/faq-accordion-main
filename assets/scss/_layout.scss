@@ -1,0 +1,116 @@
+@use './mixin';
+
+.faq{
+  &-bg{
+    min-height: 100vh;
+    background: mixin.$purple01 url(../../assets/images/background-pattern-desktop.svg) no-repeat top center;
+    position: relative;
+    @include mixin.mq{
+      background: mixin.$purple01 url(../../assets/images/background-pattern-mobile.svg) no-repeat center top;
+    }
+  }
+  &-inner{
+    background: mixin.$white;
+    border-radius: 15px;
+    padding: 40px 40px 20px;
+    max-width: 600px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    box-shadow: 0 2px 16px mixin.$purple02;
+    @include mixin.mq{
+      padding: 30px 20px 10px;
+      border-radius: 10px;
+      width: 88%;
+    }
+  }
+  &-ttl{
+    font-size: 5.4rem;
+    font-weight: 700;
+    position: relative;
+    padding-left: 1.1em;
+    margin-bottom: 20px;
+    @include mixin.mq{
+      font-size: 3rem;
+      padding-left: 1.5em;
+      margin-bottom: 10px;
+    }
+    &:before{
+      content: "";
+      display: inline-block;
+      width: 40px;
+      height: 40px;
+      background: url(../../assets/images/icon-star.svg) no-repeat center center / contain;
+      position: absolute;
+      top: 50%;
+      left: 0;
+      transform: translateY(-50%);
+      @include mixin.mq{
+        width: 24px;
+        height: 24px;
+      }
+    }
+  }
+  &-list{
+    div{
+      line-height: 1.4;
+      @include mixin.mq{
+        line-height: 1.2;
+      }
+      +div{
+        border-top: 1px solid mixin.$purple01;
+      }
+    }
+  }
+  &-q{
+    font-weight: 600;
+    padding: 28px 45px 28px 0;
+    position: relative;
+    cursor: pointer;
+    transition: .5s ease;
+    @include mixin.mq{
+      padding: 20px 45px 20px 0;
+    }
+    &:before{
+      content: "";
+      display: inline-block;
+      width: 30px;
+      height: 30px;
+      background: url(../../assets/images/icon-plus.svg) no-repeat center center / contain;
+      position: absolute;
+      top: 26px;
+      right: 0;
+      transition: .3s ease;
+      @include mixin.mq{
+        top: 50%;
+        transform: translateY(-50%);
+      }
+    }
+    &:hover{
+      @include mixin.mq(pc){
+        color: mixin.$hover;
+      }
+    }
+    &.open{
+      &:before{
+        background: url(../../assets/images/icon-minus.svg) no-repeat center center / contain;
+      }
+      +.faq-a{
+        height: auto;
+        display: block;
+        overflow: auto;
+        padding-bottom: 28px;
+        @include mixin.mq{
+          padding-bottom: 20px;
+        }
+      }
+    }
+  }
+  &-a{
+    height: 0;
+    overflow: hidden;
+    color: mixin.$purple02;
+    transition: .5s ease;
+  }
+}
